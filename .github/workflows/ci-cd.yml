@@ -37,6 +37,9 @@ jobs:
         run: ruff check app tests
 
       - name: Run Pytest
+        env:
+          MONGODB_URL: mongodb://127.0.0.1:27017
+          DATABASE_NAME: email_campaign_test_db
         run: pytest -v
 
       - name: Bandit security scan
