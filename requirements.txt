@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pymongo
+pydantic[email]
+python-dotenv
+python-multipart
+celery
+pika
+apscheduler
+email-validator
+pytest
+httpx2
+ruff
+bandit
+pip-audit
